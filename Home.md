@@ -3,7 +3,7 @@
 - canonical isomeric SMILES all match
 - experimental data:
   + experimental value
-  + experiemntal uncertainty
+  + experimental uncertainty
   + citation for experimental data
 - notes field
 - compound nicknames (not guaranteed to be useful)
